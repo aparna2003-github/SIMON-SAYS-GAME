@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon says game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="controls">
+        <button id="startEndBtn">START GAME</button>
+        <div class="score">Score: <span id="score">0</span></div>
+        <button id="resetBtn">RESET</button>
+    </div>
+    <div class="game-board">
+        <div class="pad green" type="button" id="green"></div>
+        <div class="pad red" type="button" id="red"></div>
+        <div class="pad yellow" type="button" id="yellow"></div>
+        <div class="pad blue" type="button" id="blue"></div>
+        <div class="center-circle">Level<br><span id="level">0</span></div>
+    </div>
+
+
+    <!-- Instruction Modal -->
+    <div id="instructionModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>How to Play 🎮</h2>
+            <p>1️⃣ Click <b>Start Game</b> to begin.<br>
+            2️⃣ Watch the color flash.<br>
+            3️⃣ Repeat the sequence by clicking the colors.<br>
+            4️⃣ With each round, the sequence gets longer.<br>
+            5️⃣ If you mess up or click <b>End Game</b>, the game ends.</p>
+        </div>
+    </div>
+
+    <!-- Game Over Modal -->
+    <div id="gameOverModal" class="modal">
+  <div class="modal-content">
+    <h2>Game Over!</h2>
+    <p>Your Score: <span id="finalScore">0</span></p>
+    <button id="closeGameOver">Close</button>
+  </div>
+</div>
+
+
+</body>
+<script src="script.js"></script>
+</html>
